@@ -4,9 +4,9 @@
   :author "Yukari Hafner <shinmera@tymoon.eu>"
   :maintainer "Yukari Hafner <shinmera@tymoon.eu>"
   :description "Git support modules for Forge"
-  :homepage "https://shinmera.github.io/forge"
-  :bug-tracker "https://github.com/Shinmera/forge/issues"
-  :source-control (:git "https://github.com/Shinmera/forge.git")
+  :homepage "https://shinmera.com/docs/forge"
+  :bug-tracker "https://shinmera.com/project/forge/issues"
+  :source-control (:git "https://shinmera.com/project/forge.git")
   :serial T
   :components ((:file "package")
                (:file "git"))
